@@ -125,7 +125,7 @@ app.listen(PORT, () => {
   if (!VERIFY_TOKEN) missing.push("VERIFY_TOKEN");
   if (!process.env.PAGE_ACCESS_TOKEN) missing.push("PAGE_ACCESS_TOKEN");
   if (!INSTAGRAM_ACCOUNT_ID) missing.push("INSTAGRAM_ACCOUNT_ID");
-  if (!process.env.HF_API_TOKEN) missing.push("HF_API_TOKEN");
+  if (!process.env.OPENROUTER_API_KEY) missing.push("OPENROUTER_API_KEY");
 
   if (missing.length > 0) {
     console.warn("⚠️  WARNING: Missing environment variables:", missing.join(", "));
